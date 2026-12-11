@@ -1,0 +1,114 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+header {
+    background-color: #40299c;
+    padding: 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+}
+
+.links {
+    display: flex;
+    list-style: none;
+}
+
+.links li {
+    margin: 0 12px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+}
+
+.links a:hover {
+    color: yellow;
+}
+
+.join {
+    background-color: rgb(167, 200, 21);
+    color: black;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.ram{
+    display: grid;
+    justify-content:bottom;
+}
+.hero {
+    display: flex;
+    justify-content: space-around;
+    background-color: #ffdfdf;
+}
+
+
+.submit {
+    background-color: #d1d3e9;
+    color: rgb(3, 0, 0);
+    padding: 15px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    justify-content: right;
+}
+
+footer {
+    background-color: #220579;
+    color: white;
+    padding: 30px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-box {
+    width: 30%;
+}
+
+.footer-box h3,
+.footer-box h2 {
+    margin-bottom: 15px;
+}
+
+.footer-box a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.footer-box p {
+    margin-bottom: 10px;
+}
+
+.footer-box span {
+    color: orange;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid gray;
+    margin-top: 20px;
+    padding-top: 15px;
+}
